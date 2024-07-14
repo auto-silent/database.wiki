@@ -1,0 +1,3 @@
+Welcome to the Auto-Silent-Database wiki!
+
+Database completion status
