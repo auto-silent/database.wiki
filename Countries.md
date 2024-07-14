@@ -186,7 +186,7 @@ Uganda ❌
 Ukraine ❌
 United Arab Emirates ❌
 United Kingdom ❌
-- [United States of America]() 🟠  
+- [United States of America](https://github.com/Auto-Silent/Auto-Silent-Database/wiki/United-States-of-America) 🟠  
 Uruguay ❌
 Uzbekistan ❌
 Vanuatu ❌
