@@ -1,3 +1,6 @@
+❌ - not started  
+🟠 - in progress  
+✅ - done  
 - Abbott ❌  
 - Abernathy ❌  
 - Abilene ❌  
