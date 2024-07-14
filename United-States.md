@@ -1,4 +1,4 @@
 ❌ - not started  
 🟠 - in progress  
 ✅ - done  
-[Texas](https://github.com/Auto-Silent/Auto-Silent-Database/wiki/Texas)
+- [Texas](https://github.com/Auto-Silent/Auto-Silent-Database/wiki/Texas)
