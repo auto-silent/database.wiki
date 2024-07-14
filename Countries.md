@@ -1,1 +1,1 @@
-[united states](/united-states.md)
+[united states](https://github.com/Auto-Silent/Auto-Silent-Database/wiki/united-states)
