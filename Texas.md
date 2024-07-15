@@ -3,11 +3,8 @@
 ✅ - done    
 * Abilene ✅
 * Allen ✅
-* Alto ❌
-* Alvarado ❌
-* Alvin ❌
-* Alvord ❌
-* Amarillo ❌
+* Alvin ✅
+* Amarillo 🟠
 * Amherst ❌
 * Anahuac ❌
 * Anderson ❌
