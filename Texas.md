@@ -1,19 +1,8 @@
 ❌ - not started  
 🟠 - in progress  
-✅ - done  
-* Abbott ❌  
-* Abernathy ❌  
-* Abilene ❌  
-* Ackerly ❌  
-* Addison ❌  
-* Agua Dulce ❌  
-* Alamo ❌  
-* Alba ❌  
-* Albany ❌  
-* Aledo ❌  
-* Alice ❌  
-* Allen ❌  
-* Alpine ❌
+✅ - done    
+* Abilene ✅
+* Allen ✅
 * Alto ❌
 * Alvarado ❌
 * Alvin ❌
