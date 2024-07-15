@@ -4,8 +4,7 @@
 * Abilene ✅
 * Allen ✅
 * Alvin ✅
-* Amarillo 🟠
-* Amherst ❌
+* Amarillo ✅
 * Anahuac ❌
 * Anderson ❌
 * Andrews ❌
