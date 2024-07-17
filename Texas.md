@@ -1,10 +1,10 @@
 ❌ - not started  
 🟠 - in progress  
 ✅ - done    
-* Abilene ✅
-* Allen ✅
-* Alvin ✅
-* Amarillo ✅
+* Abilene ❌
+* Allen ❌
+* Alvin ❌
+* Amarillo ❌
 * Anahuac ❌
 * Anderson ❌
 * Andrews ❌
