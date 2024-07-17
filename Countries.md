@@ -81,7 +81,7 @@
 * Iran ❌
 * Iraq ❌
 * Ireland ❌
-* Occupied Palestine (Israel) ❌
+* Israel ❌
 * Italy ❌
 * Jamaica ❌
 * Japan ❌
