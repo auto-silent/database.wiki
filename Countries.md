@@ -1,6 +1,7 @@
 ❌ - not started  
 🟠 - in progress  
 ✅ - done  
+\* Chinese mosques are not included in the database due to a different coordinate system and incompatibility with the app. The mosques will be added when (if) I find a solution.
 * Afghanistan ❌
 * Albania ❌
 * Algeria ❌
@@ -36,7 +37,7 @@
 * Central African Republic ❌
 * Chad ❌
 * Chile ❌
-* China ❌
+* China ❌*
 * Colombia ❌
 * Comoros ❌
 * Congo (Congo-Brazzaville) ❌
