@@ -5,19 +5,8 @@
 * Allen ✅
 * Alvin ✅
 * Amarillo ✅
-* Anahuac ❌
-* Anderson ❌
-* Andrews ❌
-* Angleton ❌
-* Anna ❌
-* Annona ❌
-* Anson ❌
-* Anthony ❌
-* Anton ❌
-* Aransas Pass ❌
-* Archer City ❌
-* Argyle ❌
-* Arlington ❌
+* Anna ✅
+* Arlington 🟠
 * Arp ❌
 * Asherton ❌
 * Aspermont ❌
