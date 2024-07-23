@@ -6,7 +6,7 @@
 * Alvin ✅
 * Amarillo ✅
 * Anna ✅
-* Arlington 🟠
+* Arlington ✅
 * Arp ❌
 * Asherton ❌
 * Aspermont ❌
