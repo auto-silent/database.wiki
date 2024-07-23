@@ -6,13 +6,8 @@
 * Alvin ✅
 * Amarillo ✅
 * Anna ✅
-* Arlington ✅
-* Arp ❌
-* Asherton ❌
-* Aspermont ❌
-* Athens ❌
-* Atlanta ❌
-* Aubrey ❌
+* Arlington 🟠
+* Aubrey 🟠
 * Austin ❌
 * Avery ❌
 * Avinger ❌
