@@ -7,7 +7,7 @@
 * Amarillo ✅
 * Anna ✅
 * Arlington ✅
-* Aubrey 🟠
+* Aubrey ✅
 * Austin ❌
 * Avery ❌
 * Avinger ❌
