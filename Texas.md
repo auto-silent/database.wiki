@@ -6,7 +6,7 @@
 * Alvin ✅
 * Amarillo ✅
 * Anna ✅
-* Arlington 🟠
+* Arlington ✅
 * Aubrey 🟠
 * Austin ❌
 * Avery ❌
