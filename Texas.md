@@ -161,7 +161,7 @@
 * Emory ❌
 * Encinal ❌
 * Ennis ❌
-* Euless ❌
+* Euless 🟠
 * Eustace ❌
 * Evadale ❌
 * Evant ❌
