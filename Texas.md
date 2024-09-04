@@ -600,7 +600,7 @@
 * Rotan ❌
 * Round Mountain ❌
 * Round Rock ❌
-* Rowlett ❌
+* Rowlett 🟠
 * Roxton ❌
 * Royse City ❌
 * Rule ❌
