@@ -8,7 +8,7 @@
 * Anna ✅
 * Arlington ✅
 * Aubrey ✅
-* Austin 🟠
+* Austin ✅
 * Avery ❌
 * Avinger ❌
 * Azle ❌
