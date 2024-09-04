@@ -9,14 +9,6 @@
 * Arlington ✅
 * Aubrey ✅
 * Austin ✅
-* Bailey ❌
-* Baird ❌
-* Ballinger ❌
-* Balmorhea ❌
-* Bandera ❌
-* Bangs ❌
-* Bardwell ❌
-* Barry ❌
 * Barstow ❌
 * Bartlett ❌
 * Bastrop ❌
