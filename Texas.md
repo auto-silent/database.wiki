@@ -9,7 +9,7 @@
 * Arlington ✅
 * Aubrey ✅
 * Austin ✅
-* Baytown 🟠
+* Baytown ✅
 * Beasley ❌
 * Beaumont ❌
 * Beckville ❌
