@@ -80,6 +80,66 @@
 * Burton ❌
 * Byers ❌
 * Bynum ❌
+* Caddo Mills ❌
+* Caldwell ❌
+* Calvert ❌
+* Cameron ❌
+* Campbell ❌
+* Canadian ❌
+* Canton ❌
+* Carrizo Springs ❌
+* Carrollton ❌
+* Carthage ❌
+* Cedar Hill ❌
+* Cedar Park ❌
+* Celeste ❌
+* Celina ❌
+* Center ❌
+* Centerville ❌
+* Chandler ❌
+* Channelview ❌
+* Childress ❌
+* Chireno ❌
+* Cisco ❌
+* Clarendon ❌
+* Clarksville ❌
+* Claude ❌
+* Cleburne ❌
+* Clifton ❌
+* Clint ❌
+* Coldspring ❌
+* Coleman ❌
+* College Station ❌
+* Collinsville ❌
+* Colorado City ❌
+* Columbus ❌
+* Comanche ❌
+* Commerce ❌
+* Como ❌
+* Conroe ❌
+* Converse ❌
+* Cooper ❌
+* Coppell ❌
+* Copperas Cove ❌
+* Corpus Christi ❌
+* Corrigan ❌
+* Corsicana ❌
+* Cotulla ❌
+* Crandall ❌
+* Crane ❌
+* Cranfills Gap ❌
+* Crawford ❌
+* Crockett ❌
+* Crosby ❌
+* Crosbyton ❌
+* Cross Plains ❌
+* Crowell ❌
+* Crowley ❌
+* Crystal City ❌
+* Cuero ❌
+* Cumby ❌
+* Cushing ❌
+* Cypress ❌
 * Daingerfield ❌
 * Daisetta ❌
 * Dalhart ❌
