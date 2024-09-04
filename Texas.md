@@ -9,13 +9,7 @@
 * Arlington ✅
 * Aubrey ✅
 * Austin ✅
-* Barstow ❌
-* Bartlett ❌
-* Bastrop ❌
-* Batesville ❌
-* Bay City ❌
-* Bayside ❌
-* Baytown ❌
+* Baytown 🟠
 * Beasley ❌
 * Beaumont ❌
 * Beckville ❌
