@@ -9,10 +9,6 @@
 * Arlington ✅
 * Aubrey ✅
 * Austin ✅
-* Avery ❌
-* Avinger ❌
-* Azle ❌
-* Bacliff ❌
 * Bailey ❌
 * Baird ❌
 * Ballinger ❌
