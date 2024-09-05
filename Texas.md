@@ -10,7 +10,7 @@
 * Aubrey ✅
 * Austin ✅
 * Baytown ✅
-* Beaumont 🟠
+* Beaumont ✅
 * Beckville ❌
 * Bedford ❌
 * Beeville ❌
