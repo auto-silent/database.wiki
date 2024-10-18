@@ -11,8 +11,7 @@
 * Austin ✅
 * Baytown ✅
 * Beaumont ✅
-* Beckville ❌
-* Bedford ❌
+* Bedford ✅
 * Beeville ❌
 * Bellaire ❌
 * Bellevue ❌
