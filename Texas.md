@@ -12,26 +12,6 @@
 * Baytown ✅
 * Beaumont ✅
 * Bedford ✅
-* Big Lake ❌
-* Big Sandy ❌
-* Big Spring ❌
-* Big Wells ❌
-* Bigfoot ❌
-* Bishop ❌
-* Blackwell ❌
-* Blanco ❌
-* Blanket ❌
-* Blessing ❌
-* Bloomburg ❌
-* Blooming Grove ❌
-* Bloomington ❌
-* Blossom ❌
-* Blue Ridge ❌
-* Blum ❌
-* Boerne ❌
-* Bogata ❌
-* Boling ❌
-* Bonham ❌
 * Booker ❌
 * Borger ❌
 * Bovina ❌
