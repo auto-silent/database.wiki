@@ -12,14 +12,6 @@
 * Baytown ✅
 * Beaumont ✅
 * Bedford ✅
-* Bellaire ❌
-* Bellevue ❌
-* Bells ❌
-* Bellville ❌
-* Belton ❌
-* Benavides ❌
-* Benjamin ❌
-* Bertram ❌
 * Big Lake ❌
 * Big Sandy ❌
 * Big Spring ❌
