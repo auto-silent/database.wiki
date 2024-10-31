@@ -12,7 +12,6 @@
 * Baytown ✅
 * Beaumont ✅
 * Bedford ✅
-* Beeville ❌
 * Bellaire ❌
 * Bellevue ❌
 * Bells ❌
