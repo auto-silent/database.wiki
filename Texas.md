@@ -13,30 +13,6 @@
 * Beaumont ✅
 * Bedford ✅
 * Brownsville ✅
-* Brownwood ❌
-* Bruceville ❌
-* Bruni ❌
-* Bryan ❌
-* Bryson ❌
-* Buchanan Dam ❌
-* Buckholts ❌
-* Buda ❌
-* Buffalo Gap ❌
-* Buffalo ❌
-* Bullard ❌
-* Bulverde ❌
-* Buna ❌
-* Burkburnett ❌
-* Burkeville ❌
-* Burleson ❌
-* Burnet ❌
-* Burton ❌
-* Byers ❌
-* Bynum ❌
-* Caddo Mills ❌
-* Caldwell ❌
-* Calvert ❌
-* Cameron ❌
 * Campbell ❌
 * Canadian ❌
 * Canton ❌
