@@ -13,11 +13,7 @@
 * Beaumont ✅
 * Bedford ✅
 * Brownsville ✅
-* Campbell ❌
-* Canadian ❌
-* Canton ❌
-* Carrizo Springs ❌
-* Carrollton ❌
+* Carrollton 🟠
 * Carthage ❌
 * Cedar Hill ❌
 * Cedar Park ❌
