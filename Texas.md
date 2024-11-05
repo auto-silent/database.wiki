@@ -12,18 +12,7 @@
 * Baytown ✅
 * Beaumont ✅
 * Bedford ✅
-* Brady ❌
-* Brazoria ❌
-* Breckenridge ❌
-* Bremond ❌
-* Brenham ❌
-* Bridge City ❌
-* Bridgeport ❌
-* Bronte ❌
-* Brookshire ❌
-* Brownfield ❌
-* Brownsboro ❌
-* Brownsville ❌
+* Brownsville ✅
 * Brownwood ❌
 * Bruceville ❌
 * Bruni ❌
