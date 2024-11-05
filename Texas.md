@@ -12,12 +12,6 @@
 * Baytown ✅
 * Beaumont ✅
 * Bedford ✅
-* Booker ❌
-* Borger ❌
-* Bovina ❌
-* Bowie ❌
-* Boyd ❌
-* Brackettville ❌
 * Brady ❌
 * Brazoria ❌
 * Breckenridge ❌
