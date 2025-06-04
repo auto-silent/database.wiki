@@ -9,7 +9,7 @@
 * Colorado ❌
 * Connecticut ❌
 * Delaware ❌
-* [District of Columbia](https://github.com/auto-silent/database/wiki/District-of-Columbia) 🟠
+* District of Columbia 🟠
 * Florida ❌
 * Georgia ❌
 * Hawaii ❌
