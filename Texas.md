@@ -13,7 +13,7 @@
 * Beaumont ✅
 * Bedford ✅
 * Brownsville ✅
-* Carrollton 🟠
+* Carrollton ✅
 * Carthage ❌
 * Cedar Hill ❌
 * Cedar Park ❌
