@@ -9,6 +9,7 @@
 * Colorado ❌
 * Connecticut ❌
 * Delaware ❌
+* [District of Columbia](https://github.com/auto-silent/database/wiki/District-of-Columbia) 🟠
 * Florida ❌
 * Georgia ❌
 * Hawaii ❌
@@ -43,7 +44,7 @@
 * South Carolina ❌
 * South Dakota ❌
 * Tennessee ❌
-* [Texas](https://github.com/Auto-Silent/Auto-Silent-Database/wiki/Texas) 🟠  
+* [Texas](https://github.com/auto-silent/database/wiki/Texas) 🟠  
 * Utah ❌
 * Vermont ❌
 * Virginia ❌
