@@ -1,3 +1,3 @@
 Welcome to the Auto-Silent-Database wiki!
 
-[Database completion status](https://github.com/Auto-Silent/Auto-Silent-Database/wiki/Countries)
+[Database completion status](https://github.com/auto-silent/database/wiki/Countries)
