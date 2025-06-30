@@ -1,3 +1,6 @@
+❌ - not started  
+🟠 - in progress  
+✅ - done  
 * Adham ❌
 * Al‑Ardiyat ❌
 * Al‑Jumum ❌
