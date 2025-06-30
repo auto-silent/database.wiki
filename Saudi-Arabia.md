@@ -8,7 +8,7 @@
 * Eastern ❌
 * Ha'il ❌
 * Jazan ❌
-* [Mecca](https://github.com/auto-silent/database/wiki/Mecca) ❌
+* [Mecca](https://github.com/auto-silent/database/wiki/Mecca) 🟠
 * Medina ❌
 * Najran ❌
 * Northern Borders ❌
