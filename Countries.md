@@ -153,7 +153,7 @@
 * Samoa ❌
 * San Marino ❌
 * Sao Tome and Principe ❌
-* Saudi Arabia ❌
+* [Saudi Arabia](https://github.com/auto-silent/database/wiki/Saudi-Arabia) ❌
 * Senegal ❌
 * Serbia ❌
 * Seychelles ❌
@@ -187,7 +187,7 @@
 * Ukraine ❌
 * United Arab Emirates ❌
 * United Kingdom ❌
-* [United States of America](https://github.com/Auto-Silent/Auto-Silent-Database/wiki/United-States-of-America) 🟠  
+* [United States of America](https://github.com/auto-silent/database/wiki/United-States-of-America) 🟠  
 * Uruguay ❌
 * Uzbekistan ❌
 * Vanuatu ❌
