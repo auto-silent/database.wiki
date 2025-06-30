@@ -153,7 +153,7 @@
 * Samoa ❌
 * San Marino ❌
 * Sao Tome and Principe ❌
-* [Saudi Arabia](https://github.com/auto-silent/database/wiki/Saudi-Arabia) ❌
+* [Saudi Arabia](https://github.com/auto-silent/database/wiki/Saudi-Arabia) 🟠
 * Senegal ❌
 * Serbia ❌
 * Seychelles ❌
