@@ -9,7 +9,7 @@
 * Ha'il ❌
 * Jazan ❌
 * [Mecca](https://github.com/auto-silent/database/wiki/Mecca) 🟠
-* Medina ❌
+* [Medina](https://github.com/auto-silent/database/wiki/Medina) 🟠
 * Najran ❌
 * Northern Borders ❌
 * Riyadh ❌
