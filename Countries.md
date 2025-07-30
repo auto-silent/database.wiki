@@ -58,7 +58,7 @@
 * Eritrea ❌
 * Estonia ❌
 * Eswatini (fmr. "Swaziland") ❌
-* Ethiopia ❌
+* [Ethiopia](https://github.com/auto-silent/database/wiki/Ethiopia) 🟠
 * Fiji ❌
 * Finland ❌
 * France ❌
