@@ -1,7 +1,7 @@
 ❌ - not started  
 🟠 - in progress  
 ✅ - done  
-* [Addis Ababa](https://github.com/auto-silent/database/wiki/Addis-Ababa) 🟠
+* Addis Ababa 🟠
 * Afar ❌
 * Amhara ❌
 * Benishangul-Gumuz ❌
