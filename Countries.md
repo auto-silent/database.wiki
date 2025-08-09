@@ -4,7 +4,7 @@
 \* Chinese mosques are not included in the database due to a different coordinate system and incompatibility with the app. The mosques will be added when (if) I find a solution.
 * Afghanistan ❌
 * Albania ❌
-* Algeria ❌
+* [Algeria](https://github.com/auto-silent/database/wiki/Algeria) 🟠
 * Andorra ❌
 * Angola ❌
 * Antigua and Barbuda ❌
