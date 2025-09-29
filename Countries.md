@@ -61,7 +61,7 @@
 * [Ethiopia](https://github.com/auto-silent/database/wiki/Ethiopia) 🟠
 * Fiji ❌
 * Finland ❌
-* France ❌
+* [France](https://github.com/auto-silent/database/wiki/France) 🟠
 * Gabon ❌
 * Gambia ❌
 * Georgia ❌
