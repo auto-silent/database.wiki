@@ -1,4 +1,5 @@
 ❌ - not started  
+🚫 - no mosques  
 🟠 - in progress  
 ✅ - done  
 \* Chinese mosques are not included in the database due to a different coordinate system and incompatibility with the app. The mosques will be added when (if) I find a solution.
