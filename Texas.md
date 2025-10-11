@@ -1,19 +1,145 @@
 ❌ - not started  
+🚫 - no mosques  
 🟠 - in progress  
-✅ - done    
-* Abilene ✅
-* Allen ✅
-* Alvin ✅
-* Amarillo ✅
-* Anna ✅
-* Arlington ✅
-* Aubrey ✅
-* Austin ✅
-* Baytown ✅
-* Beaumont ✅
-* Bedford ✅
-* Brownsville ✅
-* Carrollton ✅
+✅ - done  
+* Abbott ❌
+* Abernathy ❌
+* Abilene ❌
+* Ackerly ❌
+* Addison ❌
+* Agua Dulce ❌
+* Alamo ❌
+* Alba ❌
+* Albany ❌
+* Aledo ❌
+* Alice ❌
+* Allen ❌
+* Alpine ❌
+* Alto ❌
+* Alvarado ❌
+* Alvin ❌
+* Alvord ❌
+* Amarillo ❌
+* Amherst ❌
+* Anahuac ❌
+* Anderson ❌
+* Andrews ❌
+* Angleton ❌
+* Anna ❌
+* Annona ❌
+* Anson ❌
+* Anthony ❌
+* Anton ❌
+* Aransas Pass ❌
+* Archer City ❌
+* Argyle ❌
+* Arlington ❌
+* Arp ❌
+* Asherton ❌
+* Aspermont ❌
+* Athens ❌
+* Atlanta ❌
+* Aubrey ❌
+* Austin ❌
+* Avery ❌
+* Avinger ❌
+* Azle ❌
+* Bacliff ❌
+* Bailey ❌
+* Baird ❌
+* Ballinger ❌
+* Balmorhea ❌
+* Bandera ❌
+* Bangs ❌
+* Bardwell ❌
+* Barry ❌
+* Barstow ❌
+* Bartlett ❌
+* Bastrop ❌
+* Batesville ❌
+* Bay City ❌
+* Bayside ❌
+* Baytown ❌
+* Beasley ❌
+* Beaumont ❌
+* Beckville ❌
+* Bedford ❌
+* Beeville ❌
+* Bellaire ❌
+* Bellevue ❌
+* Bells ❌
+* Bellville ❌
+* Belton ❌
+* Benavides ❌
+* Benjamin ❌
+* Bertram ❌
+* Big Lake ❌
+* Big Sandy ❌
+* Big Spring ❌
+* Big Wells ❌
+* Bigfoot ❌
+* Bishop ❌
+* Blackwell ❌
+* Blanco ❌
+* Blanket ❌
+* Blessing ❌
+* Bloomburg ❌
+* Blooming Grove ❌
+* Bloomington ❌
+* Blossom ❌
+* Blue Ridge ❌
+* Blum ❌
+* Boerne ❌
+* Bogata ❌
+* Boling ❌
+* Bonham ❌
+* Booker ❌
+* Borger ❌
+* Bovina ❌
+* Bowie ❌
+* Boyd ❌
+* Brackettville ❌
+* Brady ❌
+* Brazoria ❌
+* Breckenridge ❌
+* Bremond ❌
+* Brenham ❌
+* Bridge City ❌
+* Bridgeport ❌
+* Bronte ❌
+* Brookshire ❌
+* Brownfield ❌
+* Brownsboro ❌
+* Brownsville ❌
+* Brownwood ❌
+* Bruceville ❌
+* Bruni ❌
+* Bryan ❌
+* Bryson ❌
+* Buchanan Dam ❌
+* Buckholts ❌
+* Buda ❌
+* Buffalo Gap ❌
+* Buffalo ❌
+* Bullard ❌
+* Bulverde ❌
+* Buna ❌
+* Burkburnett ❌
+* Burkeville ❌
+* Burleson ❌
+* Burnet ❌
+* Burton ❌
+* Byers ❌
+* Bynum ❌
+* Caddo Mills ❌
+* Caldwell ❌
+* Calvert ❌
+* Cameron ❌
+* Campbell ❌
+* Canadian ❌
+* Canton ❌
+* Carrizo Springs ❌
+* Carrollton ❌
 * Carthage ❌
 * Cedar Hill ❌
 * Cedar Park ❌
@@ -127,7 +253,7 @@
 * Emory ❌
 * Encinal ❌
 * Ennis ❌
-* Euless 🟠
+* Euless ❌
 * Eustace ❌
 * Evadale ❌
 * Evant ❌
@@ -388,7 +514,7 @@
 * McCamey ❌
 * McCaulley ❌
 * McGregor ❌
-* McKinney 🟠
+* McKinney ❌
 * McQueeney ❌
 * Meadow ❌
 * Medina ❌
@@ -570,7 +696,7 @@
 * Rotan ❌
 * Round Mountain ❌
 * Round Rock ❌
-* Rowlett 🟠
+* Rowlett ❌
 * Roxton ❌
 * Royse City ❌
 * Rule ❌
