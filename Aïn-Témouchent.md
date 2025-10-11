@@ -1,4 +1,5 @@
 ❌ - not started  
+🚫 - no mosques  
 🟠 - in progress  
 ✅ - done  
 * Aghlal ❌
