@@ -78,7 +78,7 @@
 * Honduras ❌
 * Hungary ❌
 * Iceland ❌
-* India ❌
+* [India](https://github.com/auto-silent/database/wiki/India) 🟠
 * Indonesia ❌
 * Iran ❌
 * Iraq ❌
