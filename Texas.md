@@ -2,9 +2,9 @@
 🚫 - no mosques  
 🟠 - in progress  
 ✅ - done  
-* Abbott ❌
-* Abernathy ❌
-* Abilene ❌
+* Abbott 🚫
+* Abernathy 🚫
+* Abilene 🟠
 * Ackerly ❌
 * Addison ❌
 * Agua Dulce ❌
