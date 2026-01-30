@@ -5,15 +5,15 @@
 * Abbott 🚫
 * Abernathy 🚫
 * Abilene 🟠
-* Ackerly ❌
-* Addison ❌
-* Agua Dulce ❌
-* Alamo ❌
-* Alba ❌
-* Albany ❌
-* Aledo ❌
-* Alice ❌
-* Allen ❌
+* Ackerly 🚫
+* Addison 🚫
+* Agua Dulce 🚫
+* Alamo 🚫
+* Alba 🚫
+* Albany 🚫
+* Aledo 🚫
+* Alice 🚫
+* Allen ✅
 * Alpine ❌
 * Alto ❌
 * Alvarado ❌
