@@ -164,7 +164,7 @@
 * Slovenia ❌
 * Solomon Islands ❌
 * Somalia ❌
-* [South Africa](https://github.com/auto-silent/database/wiki/South-Africa) ❌
+* [South Africa](https://github.com/auto-silent/database/wiki/South-Africa) 🟠
 * Spain ❌
 * Sri Lanka ❌
 * Sudan ❌
