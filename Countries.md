@@ -195,6 +195,6 @@
 * Vatican City (Holy See) ❌
 * Venezuela ❌
 * Vietnam ❌
-* Yemen ❌
+* [Yemen](https://github.com/auto-silent/database/wiki/Yemen) 🟠
 * Zambia ❌
 * Zimbabwe ❌
