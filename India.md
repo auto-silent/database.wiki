@@ -15,7 +15,7 @@
 * Gujarat ❌
 * Haryana ❌
 * Himachal Pradesh ❌
-* Jammu and Kashmir ❌
+* [Jammu and Kashmir](https://github.com/auto-silent/database/wiki/Jammu-and-Kashmir) 🟠
 * Jharkhand ❌
 * Karnataka ❌
 * [Kerala](https://github.com/auto-silent/database/wiki/Kerala) 🟠
