@@ -134,7 +134,7 @@
 * North Macedonia (formerly Macedonia) ❌
 * Norway ❌
 * Oman ❌
-* Pakistan ❌
+* [Pakistan](https://github.com/auto-silent/database/wiki/Pakistan) 🟠
 * Palau ❌
 * Palestine ❌
 * Panama ❌

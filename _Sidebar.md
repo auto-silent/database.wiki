@@ -14,6 +14,8 @@
 * **[[India]]**
     * [[Jammu and Kashmir|Jammu-and-Kashmir]]
     * [[Kerala]]
+* **[[Pakistan]]**
+    * [[Islamabad Capital Territory|Islamabad-Capital-Territory]]
 * **[[Saudi Arabia|Saudi-Arabia]]**
     * [[Mecca]]
     * [[Medina]]
