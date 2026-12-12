@@ -84,7 +84,7 @@
 * Iraq ❌
 * Ireland ❌
 * Israel ❌
-* Italy ❌
+* [Italy](https://github.com/auto-silent/database/wiki/Italy) 🟠
 * Jamaica ❌
 * Japan ❌
 * Jordan ❌
